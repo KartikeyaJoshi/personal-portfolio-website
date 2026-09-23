@@ -162,7 +162,9 @@ export function ContactSection() {
                         Message Sent!
                       </h4>
                       <p className="font-body text-sm text-text-secondary max-w-sm leading-relaxed">
-                        Thank you for reaching out. Your message has been received, and I'll get back to you shortly.
+                        {
+                          "Thank you for reaching out. Your message has been received, and I'll get back to you shortly."
+                        }
                       </p>
                     </div>
                   </motion.div>
