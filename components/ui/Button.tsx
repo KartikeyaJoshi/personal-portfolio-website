@@ -13,7 +13,7 @@ export const buttonVariants = cva(
     variants: {
       variant: {
         primary: "bg-accent-green text-white hover:bg-accent-green-hover hover:-translate-y-[2px] hover:shadow-soft",
-        secondary: "bg-transparent border border-border-custom text-text-primary hover:bg-bg-hover hover:-translate-y-[2px] hover:shadow-soft",
+        secondary: "bg-bg-card border border-border-custom text-text-primary shadow-sm hover:bg-bg-hover hover:-translate-y-[2px] hover:shadow-soft",
         social: "w-12 h-12 rounded-full border border-border-custom/50 text-text-secondary hover:text-text-primary hover:bg-bg-hover",
       },
       size: {

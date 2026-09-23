@@ -92,7 +92,7 @@ export function HomeSidebar() {
           href="#contact"
           variant="secondary"
           size="sm"
-          className="w-full justify-center select-none"
+          className="relative z-10 w-full justify-center select-none"
         >
           Get In Touch
         </Button>

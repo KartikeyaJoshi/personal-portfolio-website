@@ -19,7 +19,7 @@ export function HomeActions({ className }: { className?: string }) {
           variant="primary"
           size="sm"
           rightIcon={ArrowUpRight}
-          className="w-full select-none sm:w-auto"
+          className="relative z-10 w-full select-none sm:w-auto"
         >
           View My Work
         </Button>
@@ -28,7 +28,7 @@ export function HomeActions({ className }: { className?: string }) {
           variant="secondary"
           size="sm"
           leftIcon={FileText}
-          className="w-full select-none sm:w-auto"
+          className="relative z-10 w-full select-none sm:w-auto"
         >
           Request Resume
         </Button>

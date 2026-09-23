@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { Container } from "@/components/layout/Container";
 import { HomeHero } from "@/components/home/HomeHero";
 import { HomePortrait } from "@/components/home/HomePortrait";
@@ -10,9 +11,23 @@ export function HomeSection() {
   return (
     <section
       id="home"
-      className="flex min-h-full w-full flex-col justify-center"
+      className="relative flex min-h-full w-full flex-col justify-center overflow-hidden"
     >
-      <Container className="relative flex min-h-0 flex-1 flex-col py-4 md:py-5 lg:py-3">
+      <div
+        aria-hidden
+        className="pointer-events-none absolute inset-0 z-0 select-none"
+      >
+        <Image
+          src="/images/Mountains_BG.png"
+          alt=""
+          fill
+          priority
+          sizes="100vw"
+          className="object-cover object-bottom opacity-[0.10] dark:opacity-[0.28]"
+        />
+      </div>
+
+      <Container className="relative z-10 flex min-h-0 flex-1 flex-col py-4 md:py-5 lg:py-3">
         <div className="grid min-h-0 flex-1 grid-cols-1 gap-5 sm:gap-6 lg:grid-cols-12 lg:items-stretch lg:gap-8">
           <div className="order-1 flex min-w-0 flex-col justify-center lg:order-none lg:col-span-4">
             <HomeHero />
