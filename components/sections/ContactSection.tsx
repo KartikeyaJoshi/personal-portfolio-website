@@ -114,9 +114,9 @@ export function ContactSection() {
               <ContactCard
                 icon={Mail}
                 title="Email"
-                detail="devkartikeyajoshi@gmail.com"
+                detail="mail@kartikeyajoshi.com"
                 subDetail=""
-                href="mailto:devkartikeyajoshi@gmail.com"
+                href="mailto:mail@kartikeyajoshi.com"
               />
               <ContactCard
                 icon={WhatsAppIcon}
@@ -272,7 +272,7 @@ export function ContactSection() {
                 <div className="flex flex-wrap items-center gap-3">
                   <SocialButton icon={Linkedin} href="https://www.linkedin.com/in/kartikeyajoshii" aria-label="LinkedIn" />
                   <SocialButton icon={Github} href="https://www.github.com/kartikeyajoshi" aria-label="GitHub" />
-                  <SocialButton icon={Mail} href="mailto:devkartikeyajoshi@gmail.com" aria-label="Email" />
+                  <SocialButton icon={Mail} href="mailto:mail@kartikeyajoshi.com" aria-label="Email" />
                 </div>
               </div>
             }
